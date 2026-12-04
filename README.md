@@ -59,6 +59,4 @@ flowchart LR
 
 To start over, drop the schema (`DROP SCHEMA workspace.iot_pipeline CASCADE`), which also removes the volume, its files and checkpoints.
 
-## Screenshots
 
-_Add screenshots of the anomaly chart, the job run graph and the dashboard to `docs/` and link them here._
